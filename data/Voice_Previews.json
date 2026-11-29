@@ -4498,5 +4498,50 @@
     "approved_at_utc": "",
     "final_video_url": "",
     "error_message": ""
+  },
+  {
+    "preview_id": "6109-en-47a59e23-1",
+    "created_at_utc": "2026-11-29T11:01:10Z",
+    "sku": "6109",
+    "media_url": "https://colourdiam.com/Product/Jewellery/6109/white45/video.mp4",
+    "language": "en",
+    "voice_name": "en-GB-LibbyNeural",
+    "voice_gender": "Female",
+    "script": "This 18K gold ring features a Faint Pink diamond weighing 0.26 ct. The main stone has SI1 clarity. The design includes 41 white diamonds totalling 1.12 ct and 16 pink diamonds totalling 0.06 ct. The ring weighs 4.42 g.",
+    "preview_url": "https://github.com/dhruvalshah3557-droid/api-upload-facebook-instagram-youtube-/releases/download/voice-previews/6109-en-47a59e23-1.mp3",
+    "status": "Pending Approval",
+    "approved_at_utc": "",
+    "final_video_url": "",
+    "error_message": ""
+  },
+  {
+    "preview_id": "6109-en-47a59e23-2",
+    "created_at_utc": "2026-11-29T11:01:10Z",
+    "sku": "6109",
+    "media_url": "https://colourdiam.com/Product/Jewellery/6109/white45/video.mp4",
+    "language": "en",
+    "voice_name": "en-GB-MaisieNeural",
+    "voice_gender": "Female",
+    "script": "This 18K gold ring features a Faint Pink diamond weighing 0.26 ct. The main stone has SI1 clarity. The design includes 41 white diamonds totalling 1.12 ct and 16 pink diamonds totalling 0.06 ct. The ring weighs 4.42 g.",
+    "preview_url": "https://github.com/dhruvalshah3557-droid/api-upload-facebook-instagram-youtube-/releases/download/voice-previews/6109-en-47a59e23-2.mp3",
+    "status": "Pending Approval",
+    "approved_at_utc": "",
+    "final_video_url": "",
+    "error_message": ""
+  },
+  {
+    "preview_id": "6109-en-47a59e23-3",
+    "created_at_utc": "2026-11-29T11:01:10Z",
+    "sku": "6109",
+    "media_url": "https://colourdiam.com/Product/Jewellery/6109/white45/video.mp4",
+    "language": "en",
+    "voice_name": "en-GB-RyanNeural",
+    "voice_gender": "Male",
+    "script": "This 18K gold ring features a Faint Pink diamond weighing 0.26 ct. The main stone has SI1 clarity. The design includes 41 white diamonds totalling 1.12 ct and 16 pink diamonds totalling 0.06 ct. The ring weighs 4.42 g.",
+    "preview_url": "https://github.com/dhruvalshah3557-droid/api-upload-facebook-instagram-youtube-/releases/download/voice-previews/6109-en-47a59e23-3.mp3",
+    "status": "Approved",
+    "approved_at_utc": "2026-11-29T11:01:10Z",
+    "final_video_url": "",
+    "error_message": ""
   }
 ]
