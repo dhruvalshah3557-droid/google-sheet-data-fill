@@ -4873,5 +4873,50 @@
     "approved_at_utc": "",
     "final_video_url": "",
     "error_message": ""
+  },
+  {
+    "preview_id": "6147-en-43ce4869-1",
+    "created_at_utc": "2026-12-09T11:45:52Z",
+    "sku": "6147",
+    "media_url": "https://colourdiam.com/Product/Jewellery/6147/white360/video.mp4",
+    "language": "en",
+    "voice_name": "en-GB-LibbyNeural",
+    "voice_gender": "Female",
+    "script": "This 18K gold ring features a diamond weighing 1.01 ct. The main stone has VS1 clarity. The diamonds have D colour. The design includes 16 white diamonds totalling 0.69 ct. The ring weighs 5.80 g.",
+    "preview_url": "https://github.com/dhruvalshah3557-droid/api-upload-facebook-instagram-youtube-/releases/download/voice-previews/6147-en-43ce4869-1.mp3",
+    "status": "Approved",
+    "approved_at_utc": "2026-12-09T11:45:52Z",
+    "final_video_url": "",
+    "error_message": ""
+  },
+  {
+    "preview_id": "6147-en-43ce4869-2",
+    "created_at_utc": "2026-12-09T11:45:52Z",
+    "sku": "6147",
+    "media_url": "https://colourdiam.com/Product/Jewellery/6147/white360/video.mp4",
+    "language": "en",
+    "voice_name": "en-GB-MaisieNeural",
+    "voice_gender": "Female",
+    "script": "This 18K gold ring features a diamond weighing 1.01 ct. The main stone has VS1 clarity. The diamonds have D colour. The design includes 16 white diamonds totalling 0.69 ct. The ring weighs 5.80 g.",
+    "preview_url": "https://github.com/dhruvalshah3557-droid/api-upload-facebook-instagram-youtube-/releases/download/voice-previews/6147-en-43ce4869-2.mp3",
+    "status": "Pending Approval",
+    "approved_at_utc": "",
+    "final_video_url": "",
+    "error_message": ""
+  },
+  {
+    "preview_id": "6147-en-43ce4869-3",
+    "created_at_utc": "2026-12-09T11:45:52Z",
+    "sku": "6147",
+    "media_url": "https://colourdiam.com/Product/Jewellery/6147/white360/video.mp4",
+    "language": "en",
+    "voice_name": "en-GB-RyanNeural",
+    "voice_gender": "Male",
+    "script": "This 18K gold ring features a diamond weighing 1.01 ct. The main stone has VS1 clarity. The diamonds have D colour. The design includes 16 white diamonds totalling 0.69 ct. The ring weighs 5.80 g.",
+    "preview_url": "https://github.com/dhruvalshah3557-droid/api-upload-facebook-instagram-youtube-/releases/download/voice-previews/6147-en-43ce4869-3.mp3",
+    "status": "Pending Approval",
+    "approved_at_utc": "",
+    "final_video_url": "",
+    "error_message": ""
   }
 ]
