@@ -4843,5 +4843,35 @@
     "approved_at_utc": "",
     "final_video_url": "",
     "error_message": ""
+  },
+  {
+    "preview_id": "6147-th-43ce4869-1",
+    "created_at_utc": "2026-12-09T00:13:52Z",
+    "sku": "6147",
+    "media_url": "https://colourdiam.com/Product/Jewellery/6147/white360/video.mp4",
+    "language": "th",
+    "voice_name": "th-TH-PremwadeeNeural",
+    "voice_gender": "Female",
+    "script": "แหวน · เพชร น้ำหนักกะรัต: 1.01 ct เกรดสี: D เกรดความสะอาด: VS1 โลหะ: ทอง 18K สถาบันตรวจสอบ: GIA รหัสสินค้า: 6141 ติดต่อ Colour Diam พร้อมแจ้งรหัสสินค้า เพื่อขอภาพล่าสุดและตรวจสอบสินค้าพร้อมจำหน่าย",
+    "preview_url": "https://github.com/dhruvalshah3557-droid/api-upload-facebook-instagram-youtube-/releases/download/voice-previews/6147-th-43ce4869-1.mp3",
+    "status": "Approved",
+    "approved_at_utc": "2026-12-09T00:13:52Z",
+    "final_video_url": "",
+    "error_message": ""
+  },
+  {
+    "preview_id": "6147-th-43ce4869-2",
+    "created_at_utc": "2026-12-09T00:13:52Z",
+    "sku": "6147",
+    "media_url": "https://colourdiam.com/Product/Jewellery/6147/white360/video.mp4",
+    "language": "th",
+    "voice_name": "th-TH-NiwatNeural",
+    "voice_gender": "Male",
+    "script": "แหวน · เพชร น้ำหนักกะรัต: 1.01 ct เกรดสี: D เกรดความสะอาด: VS1 โลหะ: ทอง 18K สถาบันตรวจสอบ: GIA รหัสสินค้า: 6141 ติดต่อ Colour Diam พร้อมแจ้งรหัสสินค้า เพื่อขอภาพล่าสุดและตรวจสอบสินค้าพร้อมจำหน่าย",
+    "preview_url": "https://github.com/dhruvalshah3557-droid/api-upload-facebook-instagram-youtube-/releases/download/voice-previews/6147-th-43ce4869-2.mp3",
+    "status": "Pending Approval",
+    "approved_at_utc": "",
+    "final_video_url": "",
+    "error_message": ""
   }
 ]
