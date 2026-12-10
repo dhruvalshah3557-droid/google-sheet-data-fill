@@ -4978,5 +4978,50 @@
     "approved_at_utc": "2026-12-10T01:46:35Z",
     "final_video_url": "",
     "error_message": ""
+  },
+  {
+    "preview_id": "6163-en-0053a789-1",
+    "created_at_utc": "2026-12-10T16:01:11Z",
+    "sku": "6163",
+    "media_url": "https://colourdiam.com/Product/Jewellery/6163/white45/video.mp4",
+    "language": "en",
+    "voice_name": "en-GB-LibbyNeural",
+    "voice_gender": "Female",
+    "script": "This 18K gold ring features a Fancy Pink diamond weighing 1.03 ct. The main stone has VS clarity. The ring weighs 3.528 g.",
+    "preview_url": "https://github.com/dhruvalshah3557-droid/api-upload-facebook-instagram-youtube-/releases/download/voice-previews/6163-en-0053a789-1.mp3",
+    "status": "Approved",
+    "approved_at_utc": "2026-12-10T16:01:11Z",
+    "final_video_url": "",
+    "error_message": ""
+  },
+  {
+    "preview_id": "6163-en-0053a789-2",
+    "created_at_utc": "2026-12-10T16:01:11Z",
+    "sku": "6163",
+    "media_url": "https://colourdiam.com/Product/Jewellery/6163/white45/video.mp4",
+    "language": "en",
+    "voice_name": "en-GB-MaisieNeural",
+    "voice_gender": "Female",
+    "script": "This 18K gold ring features a Fancy Pink diamond weighing 1.03 ct. The main stone has VS clarity. The ring weighs 3.528 g.",
+    "preview_url": "https://github.com/dhruvalshah3557-droid/api-upload-facebook-instagram-youtube-/releases/download/voice-previews/6163-en-0053a789-2.mp3",
+    "status": "Pending Approval",
+    "approved_at_utc": "",
+    "final_video_url": "",
+    "error_message": ""
+  },
+  {
+    "preview_id": "6163-en-0053a789-3",
+    "created_at_utc": "2026-12-10T16:01:11Z",
+    "sku": "6163",
+    "media_url": "https://colourdiam.com/Product/Jewellery/6163/white45/video.mp4",
+    "language": "en",
+    "voice_name": "en-GB-RyanNeural",
+    "voice_gender": "Male",
+    "script": "This 18K gold ring features a Fancy Pink diamond weighing 1.03 ct. The main stone has VS clarity. The ring weighs 3.528 g.",
+    "preview_url": "https://github.com/dhruvalshah3557-droid/api-upload-facebook-instagram-youtube-/releases/download/voice-previews/6163-en-0053a789-3.mp3",
+    "status": "Pending Approval",
+    "approved_at_utc": "",
+    "final_video_url": "",
+    "error_message": ""
   }
 ]
