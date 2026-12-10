@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:28:41.701139+00:00",
+  "generated_at": "2026-12-10T03:06:54.083235+00:00",
   "stages": [
     "check"
   ],
@@ -22,7 +22,7 @@
     },
     {
       "severity": "warn",
-      "message": "jewellery_stock: 21 rows with empty 'STK'"
+      "message": "jewellery_stock: 22 rows with empty 'STK'"
     },
     {
       "severity": "warn",
@@ -30,7 +30,7 @@
     },
     {
       "severity": "warn",
-      "message": "jewellery_stock: 2682 non-http or broken media URLs"
+      "message": "jewellery_stock: 2676 non-http or broken media URLs"
     },
     {
       "severity": "warn",
@@ -42,11 +42,11 @@
     },
     {
       "severity": "warn",
-      "message": "full_stock: 1137 non-http or broken media URLs"
+      "message": "full_stock: 1136 non-http or broken media URLs"
     },
     {
       "severity": "warn",
-      "message": "full_stock: 1132/1137 rows have empty marketing cells (X..CT)"
+      "message": "full_stock: 1131/1136 rows have empty marketing cells (X..CT)"
     },
     {
       "severity": "warn",
@@ -54,7 +54,7 @@
     },
     {
       "severity": "warn",
-      "message": "auto_fetch_link_from_ftp: 1137 non-http or broken media URLs"
+      "message": "auto_fetch_link_from_ftp: 1136 non-http or broken media URLs"
     },
     {
       "severity": "warn",
