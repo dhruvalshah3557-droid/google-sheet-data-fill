@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:25:18.727953+00:00",
+  "generated_at": "2027-01-02T16:18:28.422644+00:00",
   "stages": [
     "check"
   ],
@@ -38,15 +38,7 @@
     },
     {
       "severity": "warn",
-      "message": "full_stock: has unnamed trailing header column"
-    },
-    {
-      "severity": "warn",
       "message": "full_stock: 1 duplicate 'STK's, e.g. ['7669']"
-    },
-    {
-      "severity": "error",
-      "message": "full_stock: 534 cells contain spreadsheet errors like #N/A"
     },
     {
       "severity": "warn",
@@ -89,6 +81,6 @@
       "message": "shopee: 1 duplicate 'Stock's, e.g. ['1']"
     }
   ],
-  "error_count": 1,
-  "warning_count": 20
+  "error_count": 0,
+  "warning_count": 19
 }
